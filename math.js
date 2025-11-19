@@ -53,5 +53,3 @@ quo(4,5);
 // console.log(diff(4,5));
 // console.log(prod(4,5));
 // console.log(devide(4,5));
-
-
