@@ -38,10 +38,11 @@ class LinkedList{
             current = current.next
 
         }
+        current.next = node;
     }
 }
 let list1 = new LinkedList();
-list1.insert_at_beginning(4);
-list1.insert_at_beginning(2);
-list1.insert_at_beginning(3);
+list1.insert_at_end(4);
+list1.insert_at_end(2);
+list1.insert_at_end(3);
 console.log(list1.traverse());
