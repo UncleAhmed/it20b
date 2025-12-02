@@ -16,7 +16,7 @@ class LinkedList{
         this.head = node;
     }
     traverse(){
-        let current = this.head
+        let current = this.head;
         let output = "";
 
         while(current){
@@ -25,6 +25,19 @@ class LinkedList{
             current = current.next;
         }
         return output;
+    }
+
+    insert_at_end(element){
+        const node = new Node(element);
+        if(!this.head){
+            this.head = node;
+            return;
+        }
+        let current = this.head;
+        while(current.next){
+            current = current.next
+
+        }
     }
 }
 let list1 = new LinkedList();
